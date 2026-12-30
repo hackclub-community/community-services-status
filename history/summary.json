@@ -13,7 +13,7 @@
     "time": 451,
     "timeDay": 395,
     "timeWeek": 274,
-    "timeMonth": 296,
+    "timeMonth": 304,
     "timeYear": 437,
     "dailyMinutesDown": {
       "2026-01-08": 14,
@@ -34,7 +34,7 @@
     "time": 182,
     "timeDay": 103,
     "timeWeek": 119,
-    "timeMonth": 114,
+    "timeMonth": 117,
     "timeYear": 182,
     "dailyMinutesDown": {
       "2026-01-31": 29,
@@ -55,7 +55,7 @@
     "time": 268,
     "timeDay": 335,
     "timeWeek": 253,
-    "timeMonth": 254,
+    "timeMonth": 258,
     "timeYear": 268,
     "dailyMinutesDown": {
       "2026-01-17": 108,
@@ -158,15 +158,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/wrapped.negrenavarro.me.ico",
     "slug": "wrapped",
     "status": "down",
-    "uptime": "93.18%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptime": "93.17%",
+    "uptimeDay": "95.36%",
+    "uptimeWeek": "99.34%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "94.12%",
     "time": 555,
     "timeDay": 358,
     "timeWeek": 546,
-    "timeMonth": 522,
+    "timeMonth": 526,
     "timeYear": 560,
     "dailyMinutesDown": {
       "2026-01-16": 464,
@@ -204,7 +204,7 @@
       "2026-08-17": 737,
       "2026-08-18": 170,
       "2026-09-12": 323,
-      "2026-12-30": 0
+      "2026-12-30": 67
     }
   },
   {
@@ -221,7 +221,7 @@
     "time": 260,
     "timeDay": 255,
     "timeWeek": 200,
-    "timeMonth": 196,
+    "timeMonth": 201,
     "timeYear": 256,
     "dailyMinutesDown": {
       "2026-01-02": 74,
